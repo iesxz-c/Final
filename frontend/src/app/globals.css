@@ -2,15 +2,28 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+ * AEGIS design system — "evidence ledger"
+ * Identity: archival field instrument, not a SaaS dashboard.
+ * Warm black paper, burnt-orange signal, hairline rules, square corners.
+ * Type: Segoe UI/system sans for prose, ui-monospace for data/labels.
+ * Scale: 11px mono kickers / 15px body (1.7) / 28-36px headings.
+ * Space: sections separated by rules, 8pt rhythm, max width 72rem.
+ * Motion: functional only (replay packets, progress) — no decoration.
+ */
+
 html {
-  background: #070707;
+  background: #0a0908;
   color-scheme: dark;
 }
 
 body {
-  background: #070707;
-  color: #f5f5f5;
-  font-family: Inter, ui-sans-system, system-ui, 'Segoe UI', Arial, sans-serif;
+  background: #0a0908;
+  color: #ece7df;
+  font-family: 'Segoe UI', ui-sans-system, system-ui, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
@@ -23,25 +36,30 @@ body {
   height: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #0d0d0d;
+  background: #0d0c0b;
 }
 ::-webkit-scrollbar-thumb {
-  background: #333;
-  border-radius: 999px;
-  border: 2px solid #0d0d0d;
+  background: #33302c;
+  border: 2px solid #0d0c0b;
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #ff7a18;
 }
 
+/* Flat ruled section — replaces the old elevated card treatment. */
 .panel {
-  @apply bg-panel border border-line rounded-2xl shadow-card;
+  @apply border-t border-line bg-transparent rounded-none shadow-none;
 }
 
 .kicker {
-  @apply text-[11px] font-semibold uppercase tracking-[0.22em] text-ember;
+  @apply font-mono text-[11px] font-semibold uppercase tracking-[0.24em] text-ember;
 }
 
 .mono-num {
+  font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace;
   font-variant-numeric: tabular-nums;
+}
+
+h1, h2, h3 {
+  text-wrap: balance;
 }
