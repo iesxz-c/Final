@@ -14,6 +14,7 @@ import {
   GitBranch,
 } from 'lucide-react';
 import replays from '@/data/replays.json';
+import AgentConstellation from '@/components/AgentConstellation';
 import { Badge } from '@/components/ui';
 import { fmtInt, fmtRange, shortId } from '@/lib/format';
 
@@ -198,6 +199,62 @@ export default function ReplayRoom() {
           <span className="self-center text-xs text-ash">
             Timings: {Object.entries(replay.timings ?? {}).map(([k, v]) => `${k}=${v}s`).join(' · ') || 'not recorded in trimmed trace'}
           </span>
+        </div>
+      </div>
+
+      {/* Agent constellation — animated handoffs synced to replay step */}
+      <div className="panel mt-4 overflow-hidden">
+        <div className="grid lg:grid-cols-[1.65fr_1fr]">
+          <AgentConstellation
+            activeStep={step <= 0 ? (playing ? 0 : -1) : Math.min(step - 1, 3)}
+          />
+          <div className="border-t border-line p-4 lg:border-l lg:border-t-0">
+            <p className="kicker">Agent dialogue (derived from trace)</p>
+            <div className="mt-3 space-y-2.5 font-mono text-[11.5px] leading-5">
+              {step < 1 && <p className="text-neutral-600">Press “Replay investigation” — packets light up as each agent hands off.</p>}
+              {step >= 1 && (
+                <motion.p initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} className="border-l-2 border-ember pl-3 text-neutral-300">
+                  <span className="text-embersoft">3C → 3D · PLAN</span>{' '}
+                  intent={replay.plan?.intent ?? '—'} · {(replay.plan?.queries ?? []).length} quer{(replay.plan?.queries ?? []).length === 1 ? 'y' : 'ies'} · video={replay.plan?.video_id ?? 'none'}
+                </motion.p>
+              )}
+              {step >= 2 && (
+                <motion.p initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} className="border-l-2 border-ember pl-3 text-neutral-300">
+                  <span className="text-embersoft">3D → 3E · EVIDENCE</span>{' '}
+                  {fmtInt(replay.retrieved_evidence_ids.length)} direct · {fmtInt(totalCtx)} contextual · {fmtInt(replay.groups.length)} incident group(s)
+                </motion.p>
+              )}
+              {step >= 3 && (
+                <motion.p initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} className="border-l-2 border-ember pl-3 text-neutral-300">
+                  <span className="text-embersoft">3E → 3F · CORRELATION</span>{' '}
+                  {timeline.length
+                    ? `${timeline.length} timeline · ${(replay.result_3e?.correlations ?? []).length} correlations · ${(replay.result_3e?.inferences ?? []).length} inferences`
+                    : 'empty timeline (no evidence reached 3E)'}
+                </motion.p>
+              )}
+              {step >= 4 && (
+                <motion.p initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} className="border-l-2 border-ember pl-3 text-neutral-300">
+                  {replay.failure ? (
+                    <>
+                      <span className="text-amber-300">3F ✕ REJECTED</span> {replay.failure.stage}/{replay.failure.type} — {replay.failure.error}
+                    </>
+                  ) : claims.length ? (
+                    <>
+                      <span className="text-embersoft">3F → INVESTIGATOR · REPORT</span>{' '}
+                      {claims.length} claims ({claims.filter((c) => c.status === 'supported').length} supported)
+                    </>
+                  ) : (
+                    <>
+                      <span className="text-embersoft">3F → INVESTIGATOR · ABSTAINED</span> no verifiable claims
+                    </>
+                  )}
+                </motion.p>
+              )}
+            </div>
+            <p className="mt-4 border-t border-line pt-3 text-[11px] leading-5 text-neutral-600">
+              Original procedural animation — no film stills. Packets are illustrative; counts and text come from the frozen trace.
+            </p>
+          </div>
         </div>
       </div>
 
