@@ -202,22 +202,31 @@ export default function OrchestrationBrain() {
           {brain.neurons.map((n, i) => (
             <circle key={i} cx={n.x} cy={n.y} r={n.r} fill={i % 9 === 0 ? '#ffb37a' : '#8a8a8a'} fillOpacity={phase > 0 ? 0.9 : 0.55} />
           ))}
-          {/* travelling pulses */}
-          {phase > 0 &&
-            pulses.map((l, i) => (
-              <circle key={i} r="3" fill="#ffc38a">
+          {/* travelling pulses — always flowing (dim at idle, bright when firing) */}
+          {pulses.map((l, i) => (
+            <g key={i}>
+              <circle r="3" fill="#ffc38a" opacity={phase > 0 ? 0.95 : 0.45}>
                 <animateMotion
                   dur={`${2.2 + (i % 4) * 0.7}s`}
                   repeatCount="indefinite"
                   path={`M ${l.a.x} ${l.a.y} L ${l.b.x} ${l.b.y}`}
                 />
               </circle>
-            ))}
+              <circle r="2.2" fill="#ff7a18" opacity={phase > 0 ? 0.8 : 0.35}>
+                <animateMotion
+                  dur={`${2.2 + (i % 4) * 0.7}s`}
+                  begin={`${-(1.1 + (i % 3) * 0.5)}s`}
+                  repeatCount="indefinite"
+                  path={`M ${l.b.x} ${l.b.y} L ${l.a.x} ${l.a.y}`}
+                />
+              </circle>
+            </g>
+          ))}
 
           {/* case-memory core */}
           <circle cx="400" cy="205" r="30" fill="#ff7a18" fillOpacity="0.14" stroke="#ff7a18" strokeWidth="1.6" />
           <circle cx="400" cy="205" r="7" fill="#ffb37a">
-            {phase > 0 && <animate attributeName="r" values="6;8;6" dur="1.6s" repeatCount="indefinite" />}
+            <animate attributeName="r" values="6;8;6" dur="1.6s" repeatCount="indefinite" />
           </circle>
           <text x="400" y="252" textAnchor="middle" fill="#ffb37a" fontSize="11" fontWeight="700" letterSpacing="2">
             CASE MEMORY
@@ -242,15 +251,22 @@ export default function OrchestrationBrain() {
                   strokeWidth={active ? 2 : 1.2}
                   strokeDasharray={done && !active ? '5 4' : undefined}
                 />
-                {(active || done) && (
-                  <circle r="3.2" fill="#ffc38a">
-                    <animateMotion
-                      dur={`${1.8 + i * 0.4}s`}
-                      repeatCount="indefinite"
-                      path={`M ${node.x} ${node.y} L 400 205`}
-                    />
-                  </circle>
-                )}
+                {/* bidirectional packet streams — always on, brighter when live */}
+                <circle r={active || done ? 3.4 : 2.4} fill="#ffc38a" opacity={active || done ? 1 : 0.45}>
+                  <animateMotion
+                    dur={`${1.8 + i * 0.4}s`}
+                    repeatCount="indefinite"
+                    path={`M ${node.x} ${node.y} L 400 205`}
+                  />
+                </circle>
+                <circle r={active || done ? 2.6 : 2} fill="#ff7a18" opacity={active || done ? 0.9 : 0.4}>
+                  <animateMotion
+                    dur={`${2.3 + i * 0.35}s`}
+                    begin={`${-(0.9 + i * 0.45)}s`}
+                    repeatCount="indefinite"
+                    path={`M 400 205 L ${node.x} ${node.y}`}
+                  />
+                </circle>
                 <circle
                   cx={node.x}
                   cy={node.y}
@@ -267,7 +283,7 @@ export default function OrchestrationBrain() {
           })}
         </svg>
         <p className="absolute bottom-3 left-4 text-[10px] uppercase tracking-[0.2em] text-neutral-600">
-          Synapses fire when a stage completes — packets are illustrative, counts are from the trace
+          Packets always flow between agents and case memory — brighter when a stage fires · packets illustrative, counts from the trace
         </p>
       </div>
 
