@@ -1,19 +1,54 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import type { EvidenceHit } from './retrieval';
 
 /**
  * Server-only live generation. The API key is read here and ONLY here;
- * nothing with NEXT_PUBLIC_ prefix is ever used. Returns null when live
- * mode is not configured so the route can fall back to demo mode.
+ * nothing with NEXT_PUBLIC_ prefix is ever used. Resolution order:
+ * MODEL_API_KEY env var, then the repo-root ../.env (monorepo demo),
+ * then frontend/.env.local is handled by Next itself via process.env.
+ * Live mode defaults ON when a key is configured; set
+ * AEGIS_LIVE_LLM=false to force demo mode. Returns null (demo fallback)
+ * when no key is configured.
  */
+export function getApiKey(): string | null {
+  if (process.env.MODEL_API_KEY) return process.env.MODEL_API_KEY;
+  try {
+    const text = readFileSync(join(process.cwd(), '..', '.env'), 'utf-8');
+    for (const line of text.split(/\r?\n/)) {
+      const m = line.match(/^\s*MODEL_API_KEY\s*=\s*(.+?)\s*$/);
+      if (m) {
+        const v = m[1].replace(/^['"]|['"]$/g, '');
+        return v || null;
+      }
+    }
+  } catch {
+    /* no root .env (standalone zip) — env var path still works */
+  }
+  return null;
+}
+
+export function llmStatus(): { configured: boolean; liveEnabled: boolean; model: string } {
+  const configured = Boolean(getApiKey());
+  const flag = process.env.AEGIS_LIVE_LLM;
+  const liveEnabled = configured && (flag === undefined ? true : flag === 'true');
+  return {
+    configured,
+    liveEnabled,
+    model: process.env.CCTV_LLM_MODEL || 'muse-spark-1.3-contributor',
+  };
+}
+
 export async function generateGroundedAnswer(
   question: string,
   hits: EvidenceHit[],
 ): Promise<{ answer: string; citations: string[] } | null> {
-  const key = process.env.MODEL_API_KEY;
-  const enabled = process.env.AEGIS_LIVE_LLM === 'true';
-  if (!key || !enabled) return null;
+  const status = llmStatus();
+  if (!status.liveEnabled) return null;
+  const key = getApiKey();
+  if (!key) return null;
 
-  const model = process.env.CCTV_LLM_MODEL || 'muse-spark-1.3-contributor';
+  const model = status.model;
   const evidenceDigest = hits.map((h) => ({
     evidence_id: h.evidence_id,
     video_id: h.video_id,
