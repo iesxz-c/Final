@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+.env.local
+.env*.local
+*.log
+.DS_Store
+
+# Root .gitignore excludes *.ts (video files) and data/ dirs repo-wide;
+# re-include the demo sources that legitimately match those patterns.
+!*.ts
+!*.tsx
+!src/data/
+!src/data/*.json

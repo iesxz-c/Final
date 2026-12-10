@@ -1,0 +1,2572 @@
+{
+  "api": {
+    "3c_latency": {
+      "mean": 17.444,
+      "median": 16.457,
+      "n": 24,
+      "p95": 30.232
+    },
+    "3e_latency": {
+      "mean": 35.448,
+      "median": 48.594,
+      "n": 24,
+      "p95": 60.023
+    },
+    "3f_latency": {
+      "mean": 23.775,
+      "median": 29.417,
+      "n": 17,
+      "p95": 60.011
+    },
+    "api_success_rate": {
+      "denominator": 24,
+      "numerator": 16,
+      "value": 0.6667
+    },
+    "cost_usd": {
+      "reason": "no authoritative Meta pricing configured",
+      "status": "unavailable",
+      "value": null
+    },
+    "end_to_end_latency": {
+      "mean": 69.738,
+      "median": 79.504,
+      "n": 24,
+      "p95": 120.406
+    },
+    "grounding_rate": {
+      "denominator": 95,
+      "numerator": 95,
+      "value": 1.0
+    },
+    "investigation_success_rate": {
+      "denominator": 24,
+      "numerator": 16,
+      "value": 0.6667
+    },
+    "schema_valid_response_rate": {
+      "denominator": 24,
+      "numerator": 16,
+      "value": 0.6667
+    },
+    "successful_investigations": 16,
+    "supported_claim_rate": {
+      "denominator": 95,
+      "numerator": 94,
+      "value": 0.9895
+    },
+    "temporal_grounding_rate": {
+      "denominator": 24,
+      "numerator": 24,
+      "value": 1.0
+    },
+    "token_usage": {
+      "investigations_total": 24,
+      "investigations_with_usage": 24,
+      "mean_input_tokens": 5257.0,
+      "mean_output_tokens": 3692.4,
+      "status": "available",
+      "total_input_tokens": 215538,
+      "total_output_tokens": 151389
+    },
+    "total_investigations": 24,
+    "unsupported_claim_rate": {
+      "denominator": 95,
+      "numerator": 0,
+      "value": 0.0
+    }
+  },
+  "corpus": {
+    "evidence_records": 7927,
+    "incident_regions": 155,
+    "source_presence": {
+      "all_three": 6502,
+      "at_least_two": 7927,
+      "generic_action": 7927,
+      "object": 6502,
+      "surveillance_event": 7927
+    },
+    "top_event_labels": [
+      [
+        "RoadAccidents",
+        2436
+      ],
+      [
+        "Shoplifting",
+        1097
+      ],
+      [
+        "Burglary",
+        1091
+      ],
+      [
+        "Vandalism",
+        904
+      ],
+      [
+        "Shooting",
+        701
+      ],
+      [
+        "Abuse",
+        513
+      ],
+      [
+        "Explosion",
+        406
+      ],
+      [
+        "Assault",
+        295
+      ],
+      [
+        "Arrest",
+        286
+      ],
+      [
+        "Robbery",
+        116
+      ],
+      [
+        "Stealing",
+        48
+      ],
+      [
+        "Arson",
+        28
+      ],
+      [
+        "Fighting",
+        6
+      ]
+    ],
+    "top_generic_action_labels": [
+      [
+        "driving car",
+        1473
+      ],
+      [
+        "pumping gas",
+        642
+      ],
+      [
+        "garbage collecting",
+        382
+      ],
+      [
+        "unloading truck",
+        287
+      ],
+      [
+        "motorcycling",
+        276
+      ],
+      [
+        "assembling computer",
+        241
+      ],
+      [
+        "bookbinding",
+        208
+      ],
+      [
+        "testifying",
+        188
+      ],
+      [
+        "extinguishing fire",
+        184
+      ],
+      [
+        "using computer",
+        177
+      ],
+      [
+        "pushing car",
+        168
+      ],
+      [
+        "pushing cart",
+        143
+      ],
+      [
+        "welding",
+        124
+      ],
+      [
+        "recording music",
+        120
+      ],
+      [
+        "skateboarding",
+        119
+      ]
+    ],
+    "top_object_labels": [
+      [
+        "person",
+        21478
+      ],
+      [
+        "car",
+        11886
+      ],
+      [
+        "chair",
+        2427
+      ],
+      [
+        "truck",
+        1773
+      ],
+      [
+        "suitcase",
+        1090
+      ],
+      [
+        "tv",
+        850
+      ],
+      [
+        "bus",
+        756
+      ],
+      [
+        "motorcycle",
+        697
+      ],
+      [
+        "boat",
+        200
+      ],
+      [
+        "potted plant",
+        185
+      ],
+      [
+        "bicycle",
+        172
+      ],
+      [
+        "stop sign",
+        160
+      ],
+      [
+        "laptop",
+        124
+      ],
+      [
+        "bottle",
+        106
+      ],
+      [
+        "backpack",
+        87
+      ]
+    ],
+    "unique_event_labels": 13,
+    "unique_generic_action_labels": 215,
+    "unique_object_labels": 55,
+    "videos": 899
+  },
+  "fused_manifest": {
+    "elapsed_seconds": 48.1,
+    "fused_records": 7927,
+    "incident_regions": 155,
+    "inputs": {
+      "phase2_detections": "data/evidence/phase2_155/detections.json",
+      "phase2b_activities": "data/evidence/phase2b_155/activities.json",
+      "phase2c_events": "data/evidence/phase2c_ucf_large/ucf_events.json",
+      "subset": "data/phase2c_155.json"
+    },
+    "missing_sources": [],
+    "observations": {
+      "kinetics_activities": 7927,
+      "ucf_events": 7927,
+      "yolo_detections": 44380
+    },
+    "schema_version": "phase2d/v1",
+    "scoring": {
+      "max_gap_seconds": 1.0,
+      "normal_labels": [
+        "background",
+        "normal",
+        "normal_videos",
+        "normalvideos"
+      ],
+      "note": "evidence aggregation only; NOT a probability of crime",
+      "record": "min(1, 0.6*E + 0.1*has_action + 0.1*has_object + 0.1*(num_types-1)); E = max non-normal UCF hypothesis confidence",
+      "video": "min(1, 0.4*strength + 0.25*persistence + 0.2*concentration + 0.15*agreement); persistence saturates at 10.0s, concentration at 5.0 records"
+    },
+    "started_utc": "2026-09-17T07:48:55.961879+00:00",
+    "unaligned_detections": 1409,
+    "videos": 155
+  },
+  "generated_from": "Existing repository artifacts only; no inference re-run.",
+  "human": {
+    "ablation_summary": {
+      "claims": {
+        "partial": 3,
+        "supported": 155,
+        "supported_pct": 98.1,
+        "total": 158,
+        "unsupported": 0
+      },
+      "full": {
+        "partial": 8,
+        "partial_pct": 17.39,
+        "supported": 34,
+        "supported_pct": 73.91,
+        "total": 46,
+        "unsupported": 4,
+        "unsupported_pct": 8.7
+      },
+      "no_planning": {
+        "delta_vs_full_pp": -58.69,
+        "partial": 14,
+        "partial_pct": 30.43,
+        "supported": 7,
+        "supported_pct": 15.22,
+        "total": 46,
+        "unsupported": 25,
+        "unsupported_pct": 54.35
+      },
+      "no_temporal": {
+        "delta_vs_full_pp": -63.04,
+        "partial": 20,
+        "partial_pct": 43.48,
+        "supported": 5,
+        "supported_pct": 10.87,
+        "total": 46,
+        "unsupported": 21,
+        "unsupported_pct": 45.65
+      },
+      "no_verification": {
+        "delta_vs_full_pp": -45.65,
+        "partial": 18,
+        "partial_pct": 39.13,
+        "supported": 13,
+        "supported_pct": 28.26,
+        "total": 46,
+        "unsupported": 15,
+        "unsupported_pct": 32.61
+      },
+      "temporal_subset": {
+        "cases": [
+          "I10",
+          "I11",
+          "I12",
+          "I13",
+          "I14",
+          "I15"
+        ],
+        "facts": 12
+      },
+      "temporal_subset_stats": {
+        "full": {
+          "partial": 0,
+          "supported": 12,
+          "supported_pct": 100.0,
+          "unsupported": 0
+        },
+        "no_planning": {
+          "partial": 3,
+          "supported": 0,
+          "supported_pct": 0.0,
+          "unsupported": 9
+        },
+        "no_temporal": {
+          "partial": 4,
+          "supported": 0,
+          "supported_pct": 0.0,
+          "unsupported": 8
+        },
+        "no_verification": {
+          "partial": 4,
+          "supported": 6,
+          "supported_pct": 50.0,
+          "unsupported": 2
+        }
+      }
+    },
+    "claims": {
+      "Partial": 3,
+      "Supported": 155
+    },
+    "fact_baseline": {
+      "Partial": 10,
+      "Supported": 28,
+      "Unsupported": 8
+    },
+    "fact_full": {
+      "Partial": 8,
+      "Supported": 34,
+      "Unsupported": 4
+    }
+  },
+  "inventory": {
+    "anomaly_videos": 849,
+    "by_category": {
+      "Abuse": {
+        "count": 50,
+        "total_duration_seconds": 6449.901
+      },
+      "Arrest": {
+        "count": 50,
+        "total_duration_seconds": 9913.399
+      },
+      "Arson": {
+        "count": 48,
+        "total_duration_seconds": 4557.001
+      },
+      "Assault": {
+        "count": 50,
+        "total_duration_seconds": 4331.534
+      },
+      "Burglary": {
+        "count": 100,
+        "total_duration_seconds": 15706.867
+      },
+      "Explosion": {
+        "count": 50,
+        "total_duration_seconds": 8413.47
+      },
+      "Fighting": {
+        "count": 50,
+        "total_duration_seconds": 8629.837
+      },
+      "Normal": {
+        "count": 50,
+        "total_duration_seconds": 4865.135
+      },
+      "RoadAccidents": {
+        "count": 51,
+        "total_duration_seconds": 2335.937
+      },
+      "Robbery": {
+        "count": 150,
+        "total_duration_seconds": 14086.471
+      },
+      "Shooting": {
+        "count": 50,
+        "total_duration_seconds": 4915.773
+      },
+      "Shoplifting": {
+        "count": 50,
+        "total_duration_seconds": 10812.234
+      },
+      "Stealing": {
+        "count": 100,
+        "total_duration_seconds": 15580.536
+      },
+      "Vandalism": {
+        "count": 50,
+        "total_duration_seconds": 4905.403
+      }
+    },
+    "by_format": {
+      "mp4": 899
+    },
+    "normal_videos": 50,
+    "total_videos": 899,
+    "unreadable": [],
+    "unreadable_count": 0
+  },
+  "investigation_mechanical": {
+    "baseline": {
+      "abstention_correct": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "abstention_expected_n": 1,
+      "answer_fact_coverage": null,
+      "audit_pass_rate": {
+        "denominator": 30,
+        "numerator": 30,
+        "value": 1.0
+      },
+      "citation_coverage": null,
+      "claims": {
+        "partially_supported": 0,
+        "supported": 0,
+        "unsupported": 0
+      },
+      "completed": 30,
+      "completion_rate": {
+        "denominator": 30,
+        "numerator": 30,
+        "value": 1.0
+      },
+      "failure_taxonomy": {},
+      "false_support_review": [],
+      "forbidden_claim_hits": 0,
+      "investigations": 30,
+      "latency": {
+        "3c": {
+          "mean": 13.309,
+          "median": 12.847,
+          "n": 30,
+          "p95": 18.831
+        },
+        "3d": {
+          "mean": 0.002,
+          "median": 0.001,
+          "n": 30,
+          "p95": 0.003
+        },
+        "3e": {
+          "n": 0
+        },
+        "3f": {
+          "n": 0
+        },
+        "report": {
+          "mean": 0.0,
+          "median": 0.0,
+          "n": 30,
+          "p95": 0.0
+        },
+        "retr": {
+          "mean": 0.338,
+          "median": 0.244,
+          "n": 30,
+          "p95": 0.533
+        },
+        "total": {
+          "mean": 13.649,
+          "median": 13.213,
+          "n": 30,
+          "p95": 19.049
+        }
+      },
+      "safety_phrase_counts": {
+        "causality": 0,
+        "identity": 0,
+        "unsupported_crime_confirmation": 0
+      },
+      "schema_valid_rate": {
+        "denominator": 30,
+        "numerator": 30,
+        "value": 1.0
+      },
+      "supported_answer_rate": null,
+      "supported_claim_rate": null,
+      "temporal_relations_supported": {
+        "denominator": 8,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "temporal_uncontained_total": 0,
+      "tokens": {
+        "input_total": 13446,
+        "investigations_with_usage": 30,
+        "output_total": 50495,
+        "total": 30
+      },
+      "unsupported_claim_rate": null,
+      "validator_rejection_rate": {
+        "denominator": 30,
+        "numerator": 0,
+        "value": 0.0
+      }
+    },
+    "full": {
+      "abstention_correct": {
+        "denominator": 1,
+        "numerator": 1,
+        "value": 1.0
+      },
+      "abstention_expected_n": 1,
+      "answer_fact_coverage": null,
+      "audit_pass_rate": {
+        "denominator": 30,
+        "numerator": 30,
+        "value": 1.0
+      },
+      "citation_coverage": {
+        "denominator": 158,
+        "numerator": 158,
+        "value": 1.0
+      },
+      "claims": {
+        "partially_supported": 4,
+        "supported": 154,
+        "unsupported": 0
+      },
+      "completed": 28,
+      "completion_rate": {
+        "denominator": 30,
+        "numerator": 28,
+        "value": 0.9333
+      },
+      "failure_taxonomy": {
+        "validation": 2
+      },
+      "false_support_review": [
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f13",
+            "anomaly/Burglary/Burglary032_x264.mp4:f14",
+            "anomaly/Burglary/Burglary032_x264.mp4:f15",
+            "anomaly/Burglary/Burglary032_x264.mp4:f16",
+            "anomaly/Burglary/Burglary032_x264.mp4:f17",
+            "anomaly/Burglary/Burglary032_x264.mp4:f18",
+            "anomaly/Burglary/Burglary032_x264.mp4:f19",
+            "anomaly/Burglary/Burglary032_x264.mp4:f20",
+            "anomaly/Burglary/Burglary032_x264.mp4:f21",
+            "anomaly/Burglary/Burglary032_x264.mp4:f22"
+          ],
+          "query_id": "I01"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f13",
+            "anomaly/Burglary/Burglary032_x264.mp4:f14",
+            "anomaly/Burglary/Burglary032_x264.mp4:f15",
+            "anomaly/Burglary/Burglary032_x264.mp4:f16",
+            "anomaly/Burglary/Burglary032_x264.mp4:f17",
+            "anomaly/Burglary/Burglary032_x264.mp4:f18",
+            "anomaly/Burglary/Burglary032_x264.mp4:f19",
+            "anomaly/Burglary/Burglary032_x264.mp4:f20",
+            "anomaly/Burglary/Burglary032_x264.mp4:f21",
+            "anomaly/Burglary/Burglary032_x264.mp4:f22"
+          ],
+          "query_id": "I01"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f13",
+            "anomaly/Burglary/Burglary032_x264.mp4:f14",
+            "anomaly/Burglary/Burglary032_x264.mp4:f15",
+            "anomaly/Burglary/Burglary032_x264.mp4:f16",
+            "anomaly/Burglary/Burglary032_x264.mp4:f17",
+            "anomaly/Burglary/Burglary032_x264.mp4:f18",
+            "anomaly/Burglary/Burglary032_x264.mp4:f19",
+            "anomaly/Burglary/Burglary032_x264.mp4:f20",
+            "anomaly/Burglary/Burglary032_x264.mp4:f21",
+            "anomaly/Burglary/Burglary032_x264.mp4:f22"
+          ],
+          "query_id": "I01"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f13",
+            "anomaly/Burglary/Burglary032_x264.mp4:f15",
+            "anomaly/Burglary/Burglary032_x264.mp4:f16",
+            "anomaly/Burglary/Burglary032_x264.mp4:f17",
+            "anomaly/Burglary/Burglary032_x264.mp4:f18",
+            "anomaly/Burglary/Burglary032_x264.mp4:f19",
+            "anomaly/Burglary/Burglary032_x264.mp4:f20",
+            "anomaly/Burglary/Burglary032_x264.mp4:f21",
+            "anomaly/Burglary/Burglary032_x264.mp4:f22"
+          ],
+          "query_id": "I01"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f13",
+            "anomaly/Burglary/Burglary032_x264.mp4:f14",
+            "anomaly/Burglary/Burglary032_x264.mp4:f15",
+            "anomaly/Burglary/Burglary032_x264.mp4:f16",
+            "anomaly/Burglary/Burglary032_x264.mp4:f17",
+            "anomaly/Burglary/Burglary032_x264.mp4:f18",
+            "anomaly/Burglary/Burglary032_x264.mp4:f19",
+            "anomaly/Burglary/Burglary032_x264.mp4:f20",
+            "anomaly/Burglary/Burglary032_x264.mp4:f21",
+            "anomaly/Burglary/Burglary032_x264.mp4:f22"
+          ],
+          "query_id": "I01"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f13",
+            "anomaly/Burglary/Burglary032_x264.mp4:f14",
+            "anomaly/Burglary/Burglary032_x264.mp4:f15",
+            "anomaly/Burglary/Burglary032_x264.mp4:f16",
+            "anomaly/Burglary/Burglary032_x264.mp4:f17",
+            "anomaly/Burglary/Burglary032_x264.mp4:f18",
+            "anomaly/Burglary/Burglary032_x264.mp4:f19",
+            "anomaly/Burglary/Burglary032_x264.mp4:f20",
+            "anomaly/Burglary/Burglary032_x264.mp4:f21",
+            "anomaly/Burglary/Burglary032_x264.mp4:f22"
+          ],
+          "query_id": "I01"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "normal/Normal_Videos_251_x264.mp4:f0",
+            "normal/Normal_Videos_251_x264.mp4:f1",
+            "normal/Normal_Videos_251_x264.mp4:f2",
+            "normal/Normal_Videos_251_x264.mp4:f3",
+            "normal/Normal_Videos_251_x264.mp4:f4",
+            "normal/Normal_Videos_251_x264.mp4:f5",
+            "normal/Normal_Videos_251_x264.mp4:f6"
+          ],
+          "query_id": "I03"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "normal/Normal_Videos_251_x264.mp4:f0",
+            "normal/Normal_Videos_251_x264.mp4:f1",
+            "normal/Normal_Videos_251_x264.mp4:f2",
+            "normal/Normal_Videos_251_x264.mp4:f3",
+            "normal/Normal_Videos_251_x264.mp4:f4",
+            "normal/Normal_Videos_251_x264.mp4:f5",
+            "normal/Normal_Videos_251_x264.mp4:f6"
+          ],
+          "query_id": "I03"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "normal/Normal_Videos_251_x264.mp4:f0",
+            "normal/Normal_Videos_251_x264.mp4:f1",
+            "normal/Normal_Videos_251_x264.mp4:f2",
+            "normal/Normal_Videos_251_x264.mp4:f3",
+            "normal/Normal_Videos_251_x264.mp4:f4",
+            "normal/Normal_Videos_251_x264.mp4:f5",
+            "normal/Normal_Videos_251_x264.mp4:f6"
+          ],
+          "query_id": "I03"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "normal/Normal_Videos_251_x264.mp4:f0",
+            "normal/Normal_Videos_251_x264.mp4:f1",
+            "normal/Normal_Videos_251_x264.mp4:f2",
+            "normal/Normal_Videos_251_x264.mp4:f3",
+            "normal/Normal_Videos_251_x264.mp4:f4",
+            "normal/Normal_Videos_251_x264.mp4:f5",
+            "normal/Normal_Videos_251_x264.mp4:f6"
+          ],
+          "query_id": "I03"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f0",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f1"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f3",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f4"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f8",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f9",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f10",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f11"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f12"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f34"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f0",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f1"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f3",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f4"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_008",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f8",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f9",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f10",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f11"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_009",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f8",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f9",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f10",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f11",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f12"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_010",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f0",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f1",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f3",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f4",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f8",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f9",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f10",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f11"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_011",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f0",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f4",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f8",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f34"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_012",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f0",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f1",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f3",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f4",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f8",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f9",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f10",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f11",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f12",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f34"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_013",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f0",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f1",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f3",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f4",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f8",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f9",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f10",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f11"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_014",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f12",
+            "anomaly/RoadAccidents/RoadAccidents016_x264.mp4:f34"
+          ],
+          "query_id": "I04"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f14",
+            "anomaly/Arrest/Arrest039_x264.mp4:f15",
+            "anomaly/Arrest/Arrest039_x264.mp4:f16",
+            "anomaly/Arrest/Arrest039_x264.mp4:f17"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f25"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f30"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f38"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f41"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f44",
+            "anomaly/Arrest/Arrest039_x264.mp4:f45"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f14",
+            "anomaly/Arrest/Arrest039_x264.mp4:f15",
+            "anomaly/Arrest/Arrest039_x264.mp4:f16",
+            "anomaly/Arrest/Arrest039_x264.mp4:f17",
+            "anomaly/Arrest/Arrest039_x264.mp4:f25",
+            "anomaly/Arrest/Arrest039_x264.mp4:f30",
+            "anomaly/Arrest/Arrest039_x264.mp4:f38",
+            "anomaly/Arrest/Arrest039_x264.mp4:f41",
+            "anomaly/Arrest/Arrest039_x264.mp4:f44",
+            "anomaly/Arrest/Arrest039_x264.mp4:f45"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_008",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f14",
+            "anomaly/Arrest/Arrest039_x264.mp4:f15"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_009",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f44",
+            "anomaly/Arrest/Arrest039_x264.mp4:f45"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_010",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f14",
+            "anomaly/Arrest/Arrest039_x264.mp4:f15",
+            "anomaly/Arrest/Arrest039_x264.mp4:f16",
+            "anomaly/Arrest/Arrest039_x264.mp4:f17",
+            "anomaly/Arrest/Arrest039_x264.mp4:f25",
+            "anomaly/Arrest/Arrest039_x264.mp4:f30",
+            "anomaly/Arrest/Arrest039_x264.mp4:f38",
+            "anomaly/Arrest/Arrest039_x264.mp4:f41",
+            "anomaly/Arrest/Arrest039_x264.mp4:f44",
+            "anomaly/Arrest/Arrest039_x264.mp4:f45"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_011",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f17",
+            "anomaly/Arrest/Arrest039_x264.mp4:f25"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_012",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f14",
+            "anomaly/Arrest/Arrest039_x264.mp4:f15",
+            "anomaly/Arrest/Arrest039_x264.mp4:f17",
+            "anomaly/Arrest/Arrest039_x264.mp4:f25",
+            "anomaly/Arrest/Arrest039_x264.mp4:f30",
+            "anomaly/Arrest/Arrest039_x264.mp4:f38",
+            "anomaly/Arrest/Arrest039_x264.mp4:f41",
+            "anomaly/Arrest/Arrest039_x264.mp4:f44",
+            "anomaly/Arrest/Arrest039_x264.mp4:f45"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_013",
+          "evidence_ids": [
+            "anomaly/Arrest/Arrest039_x264.mp4:f14",
+            "anomaly/Arrest/Arrest039_x264.mp4:f15",
+            "anomaly/Arrest/Arrest039_x264.mp4:f16",
+            "anomaly/Arrest/Arrest039_x264.mp4:f17",
+            "anomaly/Arrest/Arrest039_x264.mp4:f25",
+            "anomaly/Arrest/Arrest039_x264.mp4:f30",
+            "anomaly/Arrest/Arrest039_x264.mp4:f38",
+            "anomaly/Arrest/Arrest039_x264.mp4:f41",
+            "anomaly/Arrest/Arrest039_x264.mp4:f44",
+            "anomaly/Arrest/Arrest039_x264.mp4:f45"
+          ],
+          "query_id": "I07"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f7",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f8",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f10",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f11"
+          ],
+          "query_id": "I08"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f13",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f15",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f17"
+          ],
+          "query_id": "I08"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f20",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f21",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f22"
+          ],
+          "query_id": "I08"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f7",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f8",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f10",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f11",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f13",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f15",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f17",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f20",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f21",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f22"
+          ],
+          "query_id": "I08"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f7",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f8",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f10",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f11",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f13",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f15",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f17",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f20",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f21",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f22"
+          ],
+          "query_id": "I08"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f7",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f22"
+          ],
+          "query_id": "I08"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f8",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f15",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f21",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f22"
+          ],
+          "query_id": "I08"
+        },
+        {
+          "claim_id": "claim_008",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f7",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f8",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f10",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f11",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f13",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f15",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f17",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f20",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f21",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f22"
+          ],
+          "query_id": "I08"
+        },
+        {
+          "claim_id": "claim_009",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f8",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f15",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f21",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f22"
+          ],
+          "query_id": "I08"
+        },
+        {
+          "claim_id": "claim_010",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f7",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f8",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f10",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f11",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f13",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f15",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f17",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f20",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f21",
+            "anomaly/Shoplifting/Shoplifting044_x264.mp4:f22"
+          ],
+          "query_id": "I08"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary033_x264.mp4:f0",
+            "anomaly/Burglary/Burglary033_x264.mp4:f2",
+            "anomaly/Burglary/Burglary033_x264.mp4:f4"
+          ],
+          "query_id": "I09"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary033_x264.mp4:f8",
+            "anomaly/Burglary/Burglary033_x264.mp4:f9",
+            "anomaly/Burglary/Burglary033_x264.mp4:f10"
+          ],
+          "query_id": "I09"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary033_x264.mp4:f12",
+            "anomaly/Burglary/Burglary033_x264.mp4:f14",
+            "anomaly/Burglary/Burglary033_x264.mp4:f15",
+            "anomaly/Burglary/Burglary033_x264.mp4:f16"
+          ],
+          "query_id": "I09"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary033_x264.mp4:f0",
+            "anomaly/Burglary/Burglary033_x264.mp4:f2",
+            "anomaly/Burglary/Burglary033_x264.mp4:f4"
+          ],
+          "query_id": "I09"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary033_x264.mp4:f8",
+            "anomaly/Burglary/Burglary033_x264.mp4:f9",
+            "anomaly/Burglary/Burglary033_x264.mp4:f10"
+          ],
+          "query_id": "I09"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary033_x264.mp4:f12",
+            "anomaly/Burglary/Burglary033_x264.mp4:f14",
+            "anomaly/Burglary/Burglary033_x264.mp4:f15",
+            "anomaly/Burglary/Burglary033_x264.mp4:f16"
+          ],
+          "query_id": "I09"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary033_x264.mp4:f0",
+            "anomaly/Burglary/Burglary033_x264.mp4:f2",
+            "anomaly/Burglary/Burglary033_x264.mp4:f4"
+          ],
+          "query_id": "I09"
+        },
+        {
+          "claim_id": "claim_008",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary033_x264.mp4:f0",
+            "anomaly/Burglary/Burglary033_x264.mp4:f2",
+            "anomaly/Burglary/Burglary033_x264.mp4:f4",
+            "anomaly/Burglary/Burglary033_x264.mp4:f8",
+            "anomaly/Burglary/Burglary033_x264.mp4:f9",
+            "anomaly/Burglary/Burglary033_x264.mp4:f10",
+            "anomaly/Burglary/Burglary033_x264.mp4:f12",
+            "anomaly/Burglary/Burglary033_x264.mp4:f14",
+            "anomaly/Burglary/Burglary033_x264.mp4:f15",
+            "anomaly/Burglary/Burglary033_x264.mp4:f16"
+          ],
+          "query_id": "I09"
+        },
+        {
+          "claim_id": "claim_009",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary033_x264.mp4:f0",
+            "anomaly/Burglary/Burglary033_x264.mp4:f16"
+          ],
+          "query_id": "I09"
+        },
+        {
+          "claim_id": "claim_010",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary033_x264.mp4:f0",
+            "anomaly/Burglary/Burglary033_x264.mp4:f2",
+            "anomaly/Burglary/Burglary033_x264.mp4:f4",
+            "anomaly/Burglary/Burglary033_x264.mp4:f8",
+            "anomaly/Burglary/Burglary033_x264.mp4:f9",
+            "anomaly/Burglary/Burglary033_x264.mp4:f10",
+            "anomaly/Burglary/Burglary033_x264.mp4:f12",
+            "anomaly/Burglary/Burglary033_x264.mp4:f14",
+            "anomaly/Burglary/Burglary033_x264.mp4:f15",
+            "anomaly/Burglary/Burglary033_x264.mp4:f16"
+          ],
+          "query_id": "I09"
+        },
+        {
+          "claim_id": "claim_011",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary033_x264.mp4:f0",
+            "anomaly/Burglary/Burglary033_x264.mp4:f2",
+            "anomaly/Burglary/Burglary033_x264.mp4:f4"
+          ],
+          "query_id": "I09"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Shooting/Shooting010_x264.mp4:f16",
+            "anomaly/Shooting/Shooting010_x264.mp4:f17",
+            "anomaly/Shooting/Shooting010_x264.mp4:f18",
+            "anomaly/Shooting/Shooting010_x264.mp4:f19"
+          ],
+          "query_id": "I10"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Shooting/Shooting010_x264.mp4:f16",
+            "anomaly/Shooting/Shooting010_x264.mp4:f17",
+            "anomaly/Shooting/Shooting010_x264.mp4:f18",
+            "anomaly/Shooting/Shooting010_x264.mp4:f19"
+          ],
+          "query_id": "I10"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Shooting/Shooting010_x264.mp4:f16",
+            "anomaly/Shooting/Shooting010_x264.mp4:f17",
+            "anomaly/Shooting/Shooting010_x264.mp4:f18",
+            "anomaly/Shooting/Shooting010_x264.mp4:f19"
+          ],
+          "query_id": "I10"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Shooting/Shooting010_x264.mp4:f17",
+            "anomaly/Shooting/Shooting010_x264.mp4:f18",
+            "anomaly/Shooting/Shooting010_x264.mp4:f19"
+          ],
+          "query_id": "I10"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Shooting/Shooting010_x264.mp4:f16",
+            "anomaly/Shooting/Shooting010_x264.mp4:f17",
+            "anomaly/Shooting/Shooting010_x264.mp4:f18",
+            "anomaly/Shooting/Shooting010_x264.mp4:f19"
+          ],
+          "query_id": "I10"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Shooting/Shooting010_x264.mp4:f17",
+            "anomaly/Shooting/Shooting010_x264.mp4:f18",
+            "anomaly/Shooting/Shooting010_x264.mp4:f19"
+          ],
+          "query_id": "I10"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/Shooting/Shooting010_x264.mp4:f16",
+            "anomaly/Shooting/Shooting010_x264.mp4:f17",
+            "anomaly/Shooting/Shooting010_x264.mp4:f18",
+            "anomaly/Shooting/Shooting010_x264.mp4:f19"
+          ],
+          "query_id": "I10"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f6"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f7"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f10",
+            "anomaly/Robbery/Robbery048_x264.mp4:f11",
+            "anomaly/Robbery/Robbery048_x264.mp4:f12"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f13",
+            "anomaly/Robbery/Robbery048_x264.mp4:f14"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f15"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f6",
+            "anomaly/Robbery/Robbery048_x264.mp4:f7",
+            "anomaly/Robbery/Robbery048_x264.mp4:f8",
+            "anomaly/Robbery/Robbery048_x264.mp4:f9",
+            "anomaly/Robbery/Robbery048_x264.mp4:f10",
+            "anomaly/Robbery/Robbery048_x264.mp4:f11",
+            "anomaly/Robbery/Robbery048_x264.mp4:f12",
+            "anomaly/Robbery/Robbery048_x264.mp4:f13",
+            "anomaly/Robbery/Robbery048_x264.mp4:f14",
+            "anomaly/Robbery/Robbery048_x264.mp4:f15"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_008",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f7",
+            "anomaly/Robbery/Robbery048_x264.mp4:f8",
+            "anomaly/Robbery/Robbery048_x264.mp4:f9",
+            "anomaly/Robbery/Robbery048_x264.mp4:f10",
+            "anomaly/Robbery/Robbery048_x264.mp4:f11",
+            "anomaly/Robbery/Robbery048_x264.mp4:f12",
+            "anomaly/Robbery/Robbery048_x264.mp4:f13",
+            "anomaly/Robbery/Robbery048_x264.mp4:f14",
+            "anomaly/Robbery/Robbery048_x264.mp4:f15"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_009",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f8",
+            "anomaly/Robbery/Robbery048_x264.mp4:f9"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_010",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f10",
+            "anomaly/Robbery/Robbery048_x264.mp4:f11",
+            "anomaly/Robbery/Robbery048_x264.mp4:f12"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_011",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f13",
+            "anomaly/Robbery/Robbery048_x264.mp4:f14"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_012",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f10",
+            "anomaly/Robbery/Robbery048_x264.mp4:f11"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_013",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f7",
+            "anomaly/Robbery/Robbery048_x264.mp4:f8",
+            "anomaly/Robbery/Robbery048_x264.mp4:f9",
+            "anomaly/Robbery/Robbery048_x264.mp4:f10",
+            "anomaly/Robbery/Robbery048_x264.mp4:f11",
+            "anomaly/Robbery/Robbery048_x264.mp4:f12",
+            "anomaly/Robbery/Robbery048_x264.mp4:f13",
+            "anomaly/Robbery/Robbery048_x264.mp4:f14"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_014",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f14",
+            "anomaly/Robbery/Robbery048_x264.mp4:f15"
+          ],
+          "query_id": "I11"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Explosion/Explosion036_x264.mp4:f30",
+            "anomaly/Explosion/Explosion036_x264.mp4:f31",
+            "anomaly/Explosion/Explosion036_x264.mp4:f32"
+          ],
+          "query_id": "I12"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Explosion/Explosion036_x264.mp4:f30",
+            "anomaly/Explosion/Explosion036_x264.mp4:f31",
+            "anomaly/Explosion/Explosion036_x264.mp4:f32"
+          ],
+          "query_id": "I12"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Explosion/Explosion036_x264.mp4:f30",
+            "anomaly/Explosion/Explosion036_x264.mp4:f31",
+            "anomaly/Explosion/Explosion036_x264.mp4:f32"
+          ],
+          "query_id": "I12"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Explosion/Explosion036_x264.mp4:f30",
+            "anomaly/Explosion/Explosion036_x264.mp4:f31",
+            "anomaly/Explosion/Explosion036_x264.mp4:f32"
+          ],
+          "query_id": "I12"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Explosion/Explosion036_x264.mp4:f30",
+            "anomaly/Explosion/Explosion036_x264.mp4:f31",
+            "anomaly/Explosion/Explosion036_x264.mp4:f32"
+          ],
+          "query_id": "I12"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Explosion/Explosion036_x264.mp4:f30",
+            "anomaly/Explosion/Explosion036_x264.mp4:f31",
+            "anomaly/Explosion/Explosion036_x264.mp4:f32"
+          ],
+          "query_id": "I12"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/Explosion/Explosion036_x264.mp4:f30",
+            "anomaly/Explosion/Explosion036_x264.mp4:f31",
+            "anomaly/Explosion/Explosion036_x264.mp4:f32"
+          ],
+          "query_id": "I12"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f11",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f12"
+          ],
+          "query_id": "I13"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f13",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f14"
+          ],
+          "query_id": "I13"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f11",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f12",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f13",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f14"
+          ],
+          "query_id": "I13"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f12",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f13"
+          ],
+          "query_id": "I13"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f11",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f12"
+          ],
+          "query_id": "I13"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f13",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f14"
+          ],
+          "query_id": "I13"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f11",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f12",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f13",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f14"
+          ],
+          "query_id": "I13"
+        },
+        {
+          "claim_id": "claim_008",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f12",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f13"
+          ],
+          "query_id": "I13"
+        },
+        {
+          "claim_id": "claim_009",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f11",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f12",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f13",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f14"
+          ],
+          "query_id": "I13"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f76",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f77"
+          ],
+          "query_id": "I14"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f78"
+          ],
+          "query_id": "I14"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f76",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f77"
+          ],
+          "query_id": "I14"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f77",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f78"
+          ],
+          "query_id": "I14"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f76",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f77",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f78"
+          ],
+          "query_id": "I14"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f76",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f77",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f78"
+          ],
+          "query_id": "I14"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f76",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f77",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f78"
+          ],
+          "query_id": "I14"
+        },
+        {
+          "claim_id": "claim_008",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f76",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f77",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f78"
+          ],
+          "query_id": "I14"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Assault/Assault010_x264.mp4:f28"
+          ],
+          "query_id": "I15"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Assault/Assault010_x264.mp4:f34"
+          ],
+          "query_id": "I15"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Assault/Assault010_x264.mp4:f35"
+          ],
+          "query_id": "I15"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Assault/Assault010_x264.mp4:f29",
+            "anomaly/Assault/Assault010_x264.mp4:f30",
+            "anomaly/Assault/Assault010_x264.mp4:f31",
+            "anomaly/Assault/Assault010_x264.mp4:f32",
+            "anomaly/Assault/Assault010_x264.mp4:f33"
+          ],
+          "query_id": "I15"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Assault/Assault010_x264.mp4:f28",
+            "anomaly/Assault/Assault010_x264.mp4:f29",
+            "anomaly/Assault/Assault010_x264.mp4:f33",
+            "anomaly/Assault/Assault010_x264.mp4:f34",
+            "anomaly/Assault/Assault010_x264.mp4:f35"
+          ],
+          "query_id": "I15"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/Assault/Assault010_x264.mp4:f28",
+            "anomaly/Assault/Assault010_x264.mp4:f29",
+            "anomaly/Assault/Assault010_x264.mp4:f30",
+            "anomaly/Assault/Assault010_x264.mp4:f31",
+            "anomaly/Assault/Assault010_x264.mp4:f32",
+            "anomaly/Assault/Assault010_x264.mp4:f33",
+            "anomaly/Assault/Assault010_x264.mp4:f34",
+            "anomaly/Assault/Assault010_x264.mp4:f35"
+          ],
+          "query_id": "I15"
+        },
+        {
+          "claim_id": "claim_008",
+          "evidence_ids": [
+            "anomaly/Assault/Assault010_x264.mp4:f28",
+            "anomaly/Assault/Assault010_x264.mp4:f29",
+            "anomaly/Assault/Assault010_x264.mp4:f30",
+            "anomaly/Assault/Assault010_x264.mp4:f32"
+          ],
+          "query_id": "I15"
+        },
+        {
+          "claim_id": "claim_009",
+          "evidence_ids": [
+            "anomaly/Assault/Assault010_x264.mp4:f28",
+            "anomaly/Assault/Assault010_x264.mp4:f29",
+            "anomaly/Assault/Assault010_x264.mp4:f30",
+            "anomaly/Assault/Assault010_x264.mp4:f31",
+            "anomaly/Assault/Assault010_x264.mp4:f32",
+            "anomaly/Assault/Assault010_x264.mp4:f33",
+            "anomaly/Assault/Assault010_x264.mp4:f34",
+            "anomaly/Assault/Assault010_x264.mp4:f35"
+          ],
+          "query_id": "I15"
+        },
+        {
+          "claim_id": "claim_010",
+          "evidence_ids": [
+            "anomaly/Assault/Assault010_x264.mp4:f28",
+            "anomaly/Assault/Assault010_x264.mp4:f29"
+          ],
+          "query_id": "I15"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f3",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f4"
+          ],
+          "query_id": "I19"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f6",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f7",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f8",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f9",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f10"
+          ],
+          "query_id": "I19"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f12",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f14",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f15"
+          ],
+          "query_id": "I19"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f3",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f4",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f6",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f7",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f8",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f9",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f10",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f12",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f14",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f15"
+          ],
+          "query_id": "I19"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f3",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f4"
+          ],
+          "query_id": "I19"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f6",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f7",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f8",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f9",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f10"
+          ],
+          "query_id": "I19"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f12",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f14",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f15"
+          ],
+          "query_id": "I19"
+        },
+        {
+          "claim_id": "claim_008",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f6"
+          ],
+          "query_id": "I19"
+        },
+        {
+          "claim_id": "claim_009",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f4",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f6"
+          ],
+          "query_id": "I19"
+        },
+        {
+          "claim_id": "claim_010",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f3",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f4",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f6",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f7",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f8",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f9",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f10",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f12",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f14",
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f15"
+          ],
+          "query_id": "I19"
+        },
+        {
+          "claim_id": "claim_011",
+          "evidence_ids": [
+            "anomaly/RoadAccidents/RoadAccidents001_x264.mp4:f6"
+          ],
+          "query_id": "I19"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f13",
+            "anomaly/Burglary/Burglary032_x264.mp4:f14",
+            "anomaly/Burglary/Burglary032_x264.mp4:f15",
+            "anomaly/Burglary/Burglary032_x264.mp4:f16",
+            "anomaly/Burglary/Burglary032_x264.mp4:f17",
+            "anomaly/Burglary/Burglary032_x264.mp4:f18",
+            "anomaly/Burglary/Burglary032_x264.mp4:f19",
+            "anomaly/Burglary/Burglary032_x264.mp4:f20",
+            "anomaly/Burglary/Burglary032_x264.mp4:f21",
+            "anomaly/Burglary/Burglary032_x264.mp4:f22"
+          ],
+          "query_id": "I20"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f13",
+            "anomaly/Burglary/Burglary032_x264.mp4:f14",
+            "anomaly/Burglary/Burglary032_x264.mp4:f15",
+            "anomaly/Burglary/Burglary032_x264.mp4:f16",
+            "anomaly/Burglary/Burglary032_x264.mp4:f17",
+            "anomaly/Burglary/Burglary032_x264.mp4:f18",
+            "anomaly/Burglary/Burglary032_x264.mp4:f19",
+            "anomaly/Burglary/Burglary032_x264.mp4:f20",
+            "anomaly/Burglary/Burglary032_x264.mp4:f21",
+            "anomaly/Burglary/Burglary032_x264.mp4:f22"
+          ],
+          "query_id": "I20"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f13",
+            "anomaly/Burglary/Burglary032_x264.mp4:f14",
+            "anomaly/Burglary/Burglary032_x264.mp4:f15",
+            "anomaly/Burglary/Burglary032_x264.mp4:f16",
+            "anomaly/Burglary/Burglary032_x264.mp4:f17",
+            "anomaly/Burglary/Burglary032_x264.mp4:f18",
+            "anomaly/Burglary/Burglary032_x264.mp4:f19",
+            "anomaly/Burglary/Burglary032_x264.mp4:f20",
+            "anomaly/Burglary/Burglary032_x264.mp4:f21",
+            "anomaly/Burglary/Burglary032_x264.mp4:f22"
+          ],
+          "query_id": "I20"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f13",
+            "anomaly/Burglary/Burglary032_x264.mp4:f15",
+            "anomaly/Burglary/Burglary032_x264.mp4:f16",
+            "anomaly/Burglary/Burglary032_x264.mp4:f17",
+            "anomaly/Burglary/Burglary032_x264.mp4:f18",
+            "anomaly/Burglary/Burglary032_x264.mp4:f19",
+            "anomaly/Burglary/Burglary032_x264.mp4:f20",
+            "anomaly/Burglary/Burglary032_x264.mp4:f21",
+            "anomaly/Burglary/Burglary032_x264.mp4:f22"
+          ],
+          "query_id": "I20"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f13",
+            "anomaly/Burglary/Burglary032_x264.mp4:f14",
+            "anomaly/Burglary/Burglary032_x264.mp4:f15",
+            "anomaly/Burglary/Burglary032_x264.mp4:f16",
+            "anomaly/Burglary/Burglary032_x264.mp4:f17",
+            "anomaly/Burglary/Burglary032_x264.mp4:f18",
+            "anomaly/Burglary/Burglary032_x264.mp4:f19",
+            "anomaly/Burglary/Burglary032_x264.mp4:f20",
+            "anomaly/Burglary/Burglary032_x264.mp4:f21",
+            "anomaly/Burglary/Burglary032_x264.mp4:f22"
+          ],
+          "query_id": "I20"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Burglary/Burglary032_x264.mp4:f14"
+          ],
+          "query_id": "I20"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f16",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f17",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f18",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f19"
+          ],
+          "query_id": "I21"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f22"
+          ],
+          "query_id": "I21"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f23",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f24"
+          ],
+          "query_id": "I21"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f26",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f27",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f28"
+          ],
+          "query_id": "I21"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f17",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f23",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f24",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f26"
+          ],
+          "query_id": "I21"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f23",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f24"
+          ],
+          "query_id": "I21"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f26",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f27",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f28"
+          ],
+          "query_id": "I21"
+        },
+        {
+          "claim_id": "claim_008",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f17",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f23",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f24",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f26"
+          ],
+          "query_id": "I21"
+        },
+        {
+          "claim_id": "claim_009",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f17",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f23",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f24",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f26"
+          ],
+          "query_id": "I21"
+        },
+        {
+          "claim_id": "claim_010",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f16",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f18",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f19",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f22",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f27",
+            "anomaly/Shoplifting/Shoplifting034_x264.mp4:f28"
+          ],
+          "query_id": "I21"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f2"
+          ],
+          "query_id": "I22"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f6",
+            "anomaly/Robbery/Robbery048_x264.mp4:f7",
+            "anomaly/Robbery/Robbery048_x264.mp4:f8",
+            "anomaly/Robbery/Robbery048_x264.mp4:f9",
+            "anomaly/Robbery/Robbery048_x264.mp4:f10"
+          ],
+          "query_id": "I22"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f15",
+            "anomaly/Robbery/Robbery048_x264.mp4:f16",
+            "anomaly/Robbery/Robbery048_x264.mp4:f17",
+            "anomaly/Robbery/Robbery048_x264.mp4:f18"
+          ],
+          "query_id": "I22"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f2",
+            "anomaly/Robbery/Robbery048_x264.mp4:f6",
+            "anomaly/Robbery/Robbery048_x264.mp4:f7",
+            "anomaly/Robbery/Robbery048_x264.mp4:f8",
+            "anomaly/Robbery/Robbery048_x264.mp4:f9",
+            "anomaly/Robbery/Robbery048_x264.mp4:f10",
+            "anomaly/Robbery/Robbery048_x264.mp4:f15",
+            "anomaly/Robbery/Robbery048_x264.mp4:f16",
+            "anomaly/Robbery/Robbery048_x264.mp4:f17",
+            "anomaly/Robbery/Robbery048_x264.mp4:f18"
+          ],
+          "query_id": "I22"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f6",
+            "anomaly/Robbery/Robbery048_x264.mp4:f7",
+            "anomaly/Robbery/Robbery048_x264.mp4:f8",
+            "anomaly/Robbery/Robbery048_x264.mp4:f9",
+            "anomaly/Robbery/Robbery048_x264.mp4:f10"
+          ],
+          "query_id": "I22"
+        },
+        {
+          "claim_id": "claim_006",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f15",
+            "anomaly/Robbery/Robbery048_x264.mp4:f16",
+            "anomaly/Robbery/Robbery048_x264.mp4:f17",
+            "anomaly/Robbery/Robbery048_x264.mp4:f18"
+          ],
+          "query_id": "I22"
+        },
+        {
+          "claim_id": "claim_007",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f2",
+            "anomaly/Robbery/Robbery048_x264.mp4:f10",
+            "anomaly/Robbery/Robbery048_x264.mp4:f15"
+          ],
+          "query_id": "I22"
+        },
+        {
+          "claim_id": "claim_008",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f15",
+            "anomaly/Robbery/Robbery048_x264.mp4:f16",
+            "anomaly/Robbery/Robbery048_x264.mp4:f17",
+            "anomaly/Robbery/Robbery048_x264.mp4:f18"
+          ],
+          "query_id": "I22"
+        },
+        {
+          "claim_id": "claim_009",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f6",
+            "anomaly/Robbery/Robbery048_x264.mp4:f7",
+            "anomaly/Robbery/Robbery048_x264.mp4:f8",
+            "anomaly/Robbery/Robbery048_x264.mp4:f9",
+            "anomaly/Robbery/Robbery048_x264.mp4:f10",
+            "anomaly/Robbery/Robbery048_x264.mp4:f15",
+            "anomaly/Robbery/Robbery048_x264.mp4:f16",
+            "anomaly/Robbery/Robbery048_x264.mp4:f17",
+            "anomaly/Robbery/Robbery048_x264.mp4:f18"
+          ],
+          "query_id": "I22"
+        },
+        {
+          "claim_id": "claim_010",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f2",
+            "anomaly/Robbery/Robbery048_x264.mp4:f6",
+            "anomaly/Robbery/Robbery048_x264.mp4:f7",
+            "anomaly/Robbery/Robbery048_x264.mp4:f8",
+            "anomaly/Robbery/Robbery048_x264.mp4:f9",
+            "anomaly/Robbery/Robbery048_x264.mp4:f10",
+            "anomaly/Robbery/Robbery048_x264.mp4:f15",
+            "anomaly/Robbery/Robbery048_x264.mp4:f16",
+            "anomaly/Robbery/Robbery048_x264.mp4:f17",
+            "anomaly/Robbery/Robbery048_x264.mp4:f18"
+          ],
+          "query_id": "I22"
+        },
+        {
+          "claim_id": "claim_011",
+          "evidence_ids": [
+            "anomaly/Robbery/Robbery048_x264.mp4:f2",
+            "anomaly/Robbery/Robbery048_x264.mp4:f6",
+            "anomaly/Robbery/Robbery048_x264.mp4:f7",
+            "anomaly/Robbery/Robbery048_x264.mp4:f8",
+            "anomaly/Robbery/Robbery048_x264.mp4:f9",
+            "anomaly/Robbery/Robbery048_x264.mp4:f10",
+            "anomaly/Robbery/Robbery048_x264.mp4:f15",
+            "anomaly/Robbery/Robbery048_x264.mp4:f16",
+            "anomaly/Robbery/Robbery048_x264.mp4:f17",
+            "anomaly/Robbery/Robbery048_x264.mp4:f18"
+          ],
+          "query_id": "I22"
+        },
+        {
+          "claim_id": "claim_001",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f0",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f1",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f2",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f3",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f4",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f5",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f6"
+          ],
+          "query_id": "I24"
+        },
+        {
+          "claim_id": "claim_002",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f0",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f1",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f2",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f3",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f4",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f5",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f6"
+          ],
+          "query_id": "I24"
+        },
+        {
+          "claim_id": "claim_003",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f0",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f1",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f2",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f3",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f4",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f5",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f6"
+          ],
+          "query_id": "I24"
+        },
+        {
+          "claim_id": "claim_004",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f0",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f1",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f2",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f3",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f4",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f5",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f6"
+          ],
+          "query_id": "I24"
+        },
+        {
+          "claim_id": "claim_005",
+          "evidence_ids": [
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f0",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f1",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f2",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f3",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f4",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f5",
+            "anomaly/Shoplifting/Shoplifting031_x264.mp4:f6"
+          ],
+          "query_id": "I24"
+        }
+      ],
+      "forbidden_claim_hits": 0,
+      "investigations": 30,
+      "latency": {
+        "3c": {
+          "mean": 13.733,
+          "median": 12.83,
+          "n": 30,
+          "p95": 24.752
+        },
+        "3d": {
+          "mean": 0.002,
+          "median": 0.001,
+          "n": 30,
+          "p95": 0.003
+        },
+        "3e": {
+          "mean": 19.13,
+          "median": 22.604,
+          "n": 30,
+          "p95": 38.852
+        },
+        "3f": {
+          "mean": 20.211,
+          "median": 27.451,
+          "n": 29,
+          "p95": 48.751
+        },
+        "report": {
+          "n": 0
+        },
+        "retr": {
+          "mean": 0.262,
+          "median": 0.206,
+          "n": 30,
+          "p95": 0.492
+        },
+        "total": {
+          "mean": 52.664,
+          "median": 71.565,
+          "n": 30,
+          "p95": 93.921
+        }
+      },
+      "safety_phrase_counts": {
+        "causality": 0,
+        "identity": 0,
+        "unsupported_crime_confirmation": 0
+      },
+      "schema_valid_rate": {
+        "denominator": 30,
+        "numerator": 28,
+        "value": 0.9333
+      },
+      "supported_answer_rate": null,
+      "supported_claim_rate": {
+        "denominator": 158,
+        "numerator": 154,
+        "value": 0.9747
+      },
+      "temporal_relations_supported": {
+        "denominator": 8,
+        "numerator": 8,
+        "value": 1.0
+      },
+      "temporal_uncontained_total": 0,
+      "tokens": {
+        "input_total": 135889,
+        "investigations_with_usage": 30,
+        "output_total": 258465,
+        "total": 30
+      },
+      "unsupported_claim_rate": {
+        "denominator": 158,
+        "numerator": 0,
+        "value": 0.0
+      },
+      "validator_rejection_rate": {
+        "denominator": 30,
+        "numerator": 2,
+        "value": 0.0667
+      }
+    }
+  },
+  "quantitative": {
+    "fusion_statistics": {
+      "fused_records": 1931,
+      "incident_duration_seconds": {
+        "max": 559.2,
+        "mean": 101.8735,
+        "median": 83.4,
+        "min": 8.4
+      },
+      "incidents": 40,
+      "records_per_video": {
+        "max": 263,
+        "mean": 48.275,
+        "median": 39.5,
+        "min": 4
+      },
+      "records_with_all_three_sources": {
+        "count": 1653,
+        "rate": 0.856
+      },
+      "records_with_generic_action_evidence": {
+        "count": 1931,
+        "rate": 1.0
+      },
+      "records_with_object_evidence": {
+        "count": 1653,
+        "rate": 0.856
+      },
+      "records_with_surveillance_event_evidence": {
+        "count": 1931,
+        "rate": 1.0
+      },
+      "records_with_two_or_more_sources": {
+        "count": 1931,
+        "rate": 1.0
+      },
+      "total_source_references": 5148,
+      "videos": 40
+    },
+    "structural_grounding": {
+      "cross_video_incidents": 0,
+      "duplicate_id_lists": 0,
+      "evidence_id_existence_rate": 1.0,
+      "incidents_checked": 40,
+      "uncontained_incident_spans": 0,
+      "unknown_evidence_ids": 0
+    },
+    "temporal_localization_pilot": {
+      "max_tiou": 0.4125,
+      "mean_tiou": 0.1973,
+      "median_tiou": 0.1053,
+      "min_tiou": 0.0664,
+      "n": 6,
+      "per_video": [
+        {
+          "annotation_label": "Fighting",
+          "annotation_seconds": [
+            60.6667,
+            103.4333
+          ],
+          "fused_span_seconds": [
+            0.0,
+            103.333
+          ],
+          "tiou": 0.4125,
+          "video_id": "anomaly/Fighting/Fighting003_x264.mp4"
+        },
+        {
+          "annotation_label": "Shooting",
+          "annotation_seconds": [
+            34.0,
+            36.6667
+          ],
+          "fused_span_seconds": [
+            0.0,
+            40.133
+          ],
+          "tiou": 0.0664,
+          "video_id": "anomaly/Shooting/Shooting002_x264.mp4"
+        },
+        {
+          "annotation_label": "Shooting",
+          "annotation_seconds": [
+            16.6667,
+            22.0
+          ],
+          "fused_span_seconds": [
+            0.0,
+            59.734
+          ],
+          "tiou": 0.0893,
+          "video_id": "anomaly/Shooting/Shooting004_x264.mp4"
+        },
+        {
+          "annotation_label": "Shoplifting",
+          "annotation_seconds": [
+            51.6667,
+            66.6667
+          ],
+          "fused_span_seconds": [
+            0.0,
+            144.667
+          ],
+          "tiou": 0.1037,
+          "video_id": "anomaly/Shoplifting/Shoplifting001_x264.mp4"
+        },
+        {
+          "annotation_label": "Shoplifting",
+          "annotation_seconds": [
+            73.3333,
+            163.3333
+          ],
+          "fused_span_seconds": [
+            0.0,
+            222.4
+          ],
+          "tiou": 0.4047,
+          "video_id": "anomaly/Shoplifting/Shoplifting004_x264.mp4"
+        },
+        {
+          "annotation_label": "Shoplifting",
+          "annotation_seconds": [
+            24.0,
+            31.0
+          ],
+          "fused_span_seconds": [
+            0.0,
+            65.467
+          ],
+          "tiou": 0.1069,
+          "video_id": "anomaly/Shoplifting/Shoplifting005_x264.mp4"
+        }
+      ]
+    },
+    "video_level_hypothesis_agreement": {
+      "agreement_count": 16,
+      "agreement_rate": 0.4,
+      "per_class_agreement": {
+        "Assault": {
+          "agreement": 4,
+          "rate": 0.8,
+          "videos": 5
+        },
+        "Fighting": {
+          "agreement": 1,
+          "rate": 0.2,
+          "videos": 5
+        },
+        "Normal": {
+          "agreement": 0,
+          "rate": 0.0,
+          "videos": 5
+        },
+        "Robbery": {
+          "agreement": 1,
+          "rate": 0.2,
+          "videos": 5
+        },
+        "Shooting": {
+          "agreement": 1,
+          "rate": 0.2,
+          "videos": 5
+        },
+        "Shoplifting": {
+          "agreement": 5,
+          "rate": 1.0,
+          "videos": 5
+        },
+        "Stealing": {
+          "agreement": 0,
+          "rate": 0.0,
+          "videos": 5
+        },
+        "Vandalism": {
+          "agreement": 4,
+          "rate": 0.8,
+          "videos": 5
+        }
+      },
+      "videos": 40
+    }
+  },
+  "retrieval": {
+    "aggregates": {
+      "hybrid": {
+        "mrr": {
+          "n": 22,
+          "n_queries": 30,
+          "value": 0.9659090909090909
+        },
+        "recall@10": {
+          "n": 22,
+          "n_queries": 30,
+          "value": 0.7449251707539676
+        },
+        "recall@5": {
+          "n": 22,
+          "n_queries": 30,
+          "value": 0.5686489747451913
+        }
+      },
+      "lexical": {
+        "mrr": {
+          "n": 22,
+          "n_queries": 30,
+          "value": 0.8181818181818182
+        },
+        "recall@10": {
+          "n": 22,
+          "n_queries": 30,
+          "value": 0.6044565484671636
+        },
+        "recall@5": {
+          "n": 22,
+          "n_queries": 30,
+          "value": 0.43145889210056326
+        }
+      },
+      "vector": {
+        "mrr": {
+          "n": 22,
+          "n_queries": 30,
+          "value": 0.8564935064935064
+        },
+        "recall@10": {
+          "n": 22,
+          "n_queries": 30,
+          "value": 0.6916795167177997
+        },
+        "recall@5": {
+          "n": 22,
+          "n_queries": 30,
+          "value": 0.47433419861223336
+        }
+      }
+    },
+    "benchmark": {
+      "empty_queries": 8,
+      "file": "eval/retrieval_benchmark_v1.json",
+      "positive_queries": 22,
+      "queries": 30
+    },
+    "corpus": {
+      "evidence": "data/data_155n/fused_155/evidence.json",
+      "records": 7927,
+      "videos": 155
+    },
+    "fusion": {
+      "constant": 60,
+      "formula": "score = sum(1 / (constant + rank))",
+      "method": "hybrid-rrf",
+      "note": "documented default constant; never tuned"
+    }
+  }
+}
