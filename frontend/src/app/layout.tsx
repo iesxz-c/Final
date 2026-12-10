@@ -12,6 +12,7 @@ export const metadata: Metadata = {
 const NAV = [
   { href: '/', label: 'Command Centre' },
   { href: '/investigation', label: 'Investigation Room' },
+  { href: '/orchestration', label: 'Orchestration' },
   { href: '/workspace', label: 'Workspace' },
   { href: '/research', label: 'Research' },
   { href: '/archive', label: 'Archive' },
