@@ -153,7 +153,7 @@ export default function ResearchPage() {
  <h3 className="mt-1 text-xl font-bold text-white">Mechanical outcomes</h3>
  <div className="mt-4 space-y-2 text-sm">
  {Object.entries(mech).map(([arm, m]) => (
- <div key={arm} className="flex flex-wrap items-center justify-between gap-2 rounded-sm border border-line bg-black/30 px-4 py-3">
+ <div key={arm} className="flex flex-wrap items-center justify-between gap-2 border-l-2 border-line py-3 pl-4">
  <span className="font-semibold capitalize text-white">{arm}</span>
  <span className="mono-num text-neutral-300">
  {m.completed ?? '—'}/{m.investigations ?? '—'} completed · latency mean {m.latency?.total?.mean?.toFixed(1) ?? '—'}s · tokens {m.tokens?.status === 'unavailable' ? 'unavailable' : `${fmtInt(m.tokens?.input_total)}/${fmtInt(m.tokens?.output_total)} in/out`}
@@ -198,7 +198,7 @@ export default function ResearchPage() {
  ['3E · Temporal Correlation', 'LLM reasons only over supplied evidence; every observation cites record IDs; Python checks containment.'],
  ['3F · Verification + Report', 'Every claim verified exactly once against evidence; unsupported language rejected, never repaired.'],
  ].map(([title, body]) => (
- <div key={title} className="rounded-sm border border-line bg-black/30 p-4">
+ <div key={title} className="border-t border-line pt-4">
  <p className="font-semibold text-white">{title}</p>
  <p className="mt-2 text-ash">{body}</p>
  </div>

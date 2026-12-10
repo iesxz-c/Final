@@ -176,7 +176,7 @@ export default function Workspace() {
  <div className="mt-4 space-y-3">
  {(result.hits ?? []).length === 0 && <p className="text-sm text-ash">No records matched. Try a label that exists in the corpus (person, fighting, burglary, truck…). Empty results are a finding, not an error.</p>}
  {(result.hits ?? []).map((h) => (
- <article key={h.evidence_id} className="rounded-sm border border-line bg-black/30 p-4">
+ <article key={h.evidence_id} className="border-t border-line pt-4">
  <div className="flex flex-wrap items-center gap-2 text-xs">
  <span className="rounded bg-ember/15 px-2 py-1 font-semibold text-embersoft">{h.matched_source}</span>
  <span className="font-semibold text-white">“{h.matched_label}”</span>

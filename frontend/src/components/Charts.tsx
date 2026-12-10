@@ -55,7 +55,7 @@ export function SimpleBars({
  contentStyle={{ background: '#141414', border: '1px solid #2a2a2a', borderRadius: 2, color: '#fff' }}
  formatter={(v: unknown) => [`${Number(v)}${unit}`, name]}
  />
- <Bar dataKey={dataKey} name={name} radius={[6, 6, 0, 0]}>
+ <Bar dataKey={dataKey} name={name} radius={[0, 0, 0, 0]}>
  {data.map((row, i) => (
  <Cell key={i} fill={typeof row[dataKey] === 'number' && Number(row[dataKey]) === 0 ? '#333' : color} />
  ))}
@@ -80,9 +80,9 @@ export function RetrievalBars({ data }: { data: Row[] }) {
  formatter={(v: unknown, n: unknown) => [Number(v).toFixed(4), String(n)]}
  />
  <Legend wrapperStyle={{ color: '#d4d4d4', fontSize: 12 }} />
- <Bar dataKey="Lexical" fill={GREY} radius={[6, 6, 0, 0]} />
- <Bar dataKey="Dense" fill={LIGHT} radius={[6, 6, 0, 0]} />
- <Bar dataKey="Hybrid" fill={ORANGE} radius={[6, 6, 0, 0]} />
+ <Bar dataKey="Lexical" fill={GREY} radius={[0, 0, 0, 0]} />
+ <Bar dataKey="Dense" fill={LIGHT} radius={[0, 0, 0, 0]} />
+ <Bar dataKey="Hybrid" fill={ORANGE} radius={[0, 0, 0, 0]} />
  </BarChart>
  </ResponsiveContainer>
  </div>
@@ -104,7 +104,7 @@ export function GradeBars({ data }: { data: Row[] }) {
  <Legend wrapperStyle={{ color: '#d4d4d4', fontSize: 12 }} />
  <Bar dataKey="Supported" stackId="g" fill={ORANGE} radius={[0, 0, 0, 0]} />
  <Bar dataKey="Partial" stackId="g" fill="#facc15" radius={[0, 0, 0, 0]} />
- <Bar dataKey="Unsupported" stackId="g" fill={GREEN} radius={[0, 6, 6, 0]} />
+ <Bar dataKey="Unsupported" stackId="g" fill={GREEN} radius={[0, 0, 0, 0]} />
  </BarChart>
  </ResponsiveContainer>
  </div>

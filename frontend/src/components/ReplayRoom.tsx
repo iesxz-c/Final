@@ -317,12 +317,12 @@ export default function ReplayRoom() {
  </p>
  <div className="mt-4 space-y-4">
  {replay.groups.map((g) => (
- <div key={g.incident_id} className="rounded-sm border border-line bg-black/30 p-4">
+ <div key={g.incident_id} className="border-t border-line pt-4">
  <p className="break-all font-mono text-xs text-embersoft">{g.incident_id}</p>
  <p className="mt-1 text-xs text-ash">{fmtRange(g.incident_start_time, g.incident_end_time)} · hypotheses: {(g.event_hypotheses ?? []).join(', ') || '—'}</p>
  <div className="mt-3 grid gap-2 md:grid-cols-2">
  {g.matched_evidence.slice(0, 4).map((r) => (
- <div key={r.evidence_id} className="rounded-sm border border-ember/25 bg-ember/5 p-3 text-xs">
+ <div key={r.evidence_id} className="border-l-2 border-ember py-2 pl-3 text-xs">
  <p className="break-all font-mono text-neutral-100">{shortId(r.evidence_id)}</p>
  <p className="mt-1 text-ash">{fmtRange(r.start_time, r.end_time)} · objects: {labelList(r.objects)} · events: {labelList(r.events)}</p>
  </div>
@@ -348,7 +348,7 @@ export default function ReplayRoom() {
  ) : (
  <ol className="mt-4 space-y-3">
  {timeline.map((t, i) => (
- <li key={i} className="rounded-sm border border-line bg-black/30 p-4">
+ <li key={i} className="border-t border-line pt-4">
  <p className="mono-num text-xs font-semibold text-ember">{fmtRange(t.start_time, t.end_time)}</p>
  <p className="mt-2 text-sm leading-6 text-neutral-200">{t.observation?.text}</p>
  <p className="mt-2 break-all font-mono text-[11px] text-neutral-500">{(t.evidence_ids ?? []).map(shortId).join(' · ')}</p>
@@ -383,7 +383,7 @@ export default function ReplayRoom() {
  </div>
  <ol className="mt-4 space-y-3">
  {claims.map((c) => (
- <li key={c.claim_id} className="rounded-sm border border-line bg-black/30 p-4">
+ <li key={c.claim_id} className="border-t border-line pt-4">
  <p className="text-sm leading-6 text-neutral-100">{c.claim}</p>
  <p className="mt-2 text-xs text-ash">
  <span className="font-semibold text-ember">{c.claim_id}</span> · {c.status} · cites: {(c.evidence_ids ?? []).map(shortId).join(', ')}

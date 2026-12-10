@@ -63,3 +63,10 @@ body {
 h1, h2, h3 {
   text-wrap: balance;
 }
+
+/* Editorial display face — dossier headings, not dashboard chrome. */
+.font-display {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
